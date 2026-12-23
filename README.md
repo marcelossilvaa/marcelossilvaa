@@ -13,7 +13,7 @@ I build and analyze A/B tests and personalizations for enterprise brands such as
 - 💻 **Full Stack:** JavaScript, TypeScript, React, Next.js, Tailwind CSS, Shopify (Liquid and headless) and Capacitor
 - 🤖 **AI tooling:** Claude Code, Cursor and n8n to speed up CRO development and operations
 
-🏅 Adobe Certified Professional: Adobe Target Business Practitioner · GitHub Copilot (Microsoft)<br>
+🏅 Adobe Certified Professional: Adobe Target Business Practitioner · Adobe Analytics Business Practitioner · GitHub Copilot (Microsoft)<br>
 🎓 B.Sc. in Computer Science · 📍 Vitória da Conquista, Bahia, Brazil
 
 > Most of my CRO work lives in private client repositories. The public repos here are side projects and studies.
